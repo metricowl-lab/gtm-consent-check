@@ -1,5 +1,10 @@
 homepage: "https://www.metricowl.co.uk/gtm-templates"
 documentation: "https://github.com/metricowl-lab/gtm-consent-check#readme"
 versions:
+  - sha: bcade6cdb2de31174a683b2552ac1ac16524b3e9
+    changeNotes: |-
+      Template name now starts with Metric Owl and says whether it's a tag or a variable.
+      Description links to the documentation and support page.
+      Licence copyright line filled in.
   - sha: c27f6433633b5d992191e277caaeb16be2041bed
     changeNotes: Initial release.
